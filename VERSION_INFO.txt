@@ -4,12 +4,24 @@ NAMAZ VAKTİ UYGULAMASI - SÜRÜM GEÇMİŞİ VE DEĞİŞİKLİK GÜNLÜĞÜ (VE
 Proje      : Namaz Vakti (Android - Flutter / Dart + Native Kotlin)
 Paket Adı  : com.senayazilim.namazvakti
 Mimari     : %100 Çevrimdışı (Sıfır İnternet İzni) • Diyanet Usulü & Hassas Mod
-Son Sürüm  : v1.1.18 (Build 18) - 28.12.2026
+Son Sürüm  : v1.1.19 (Build 19) - 28.12.2026
 APK Çıktısı: build/app/outputs/flutter-apk/NamazVaktiApp.apk
 Web Sitesi : https://senayazilim.com/products/NamazVaktiApp/
 GitHub     : https://github.com/senayazilim/NamazVaktiApp/releases
 Geliştirici: Sena Yazılım - info@senayazilim.com
 ================================================================================
+
+
+--------------------------------------------------------------------------------
+v1.1.19 (Build 19) - 28.12.2026
+--------------------------------------------------------------------------------
+[Hata Düzeltmeleri]
+- Kıble Pusulasındaki yön harflerinin (K, D, G, B / N, E, S, W) pusula döndükçe
+  ters veya yan görünmesi sorunu giderildi; yön harfleri artık hem Kuzey hem
+  Güney yarım kürede ve her cihaz yöneliminde (0°–360°) dinamik olarak daima
+  dik ve okunaklı kalır.
+- Kıble yön okunun merkez dairenin arkasında kısmen gizlenmemesi için ok
+  konumu netleştirildi.
 
 
 --------------------------------------------------------------------------------
