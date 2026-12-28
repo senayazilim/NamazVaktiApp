@@ -4,12 +4,21 @@ NAMAZ VAKTİ UYGULAMASI - SÜRÜM GEÇMİŞİ VE DEĞİŞİKLİK GÜNLÜĞÜ (VE
 Proje      : Namaz Vakti (Android - Flutter / Dart + Native Kotlin)
 Paket Adı  : com.senayazilim.namazvakti
 Mimari     : %100 Çevrimdışı (Sıfır İnternet İzni) • Diyanet Usulü & Hassas Mod
-Son Sürüm  : v1.1.19 (Build 19) - 28.12.2026
+Son Sürüm  : v1.1.20 (Build 20) - 28.12.2026
 APK Çıktısı: build/app/outputs/flutter-apk/NamazVaktiApp.apk
 Web Sitesi : https://senayazilim.com/products/NamazVaktiApp/
 GitHub     : https://github.com/senayazilim/NamazVaktiApp/releases
 Geliştirici: Sena Yazılım - info@senayazilim.com
 ================================================================================
+
+
+--------------------------------------------------------------------------------
+v1.1.20 (Build 20) - 28.12.2026
+--------------------------------------------------------------------------------
+[Dağıtım ve Paketleme]
+- Güncel stabil sürümün temiz release APK derlemesi (com.senayazilim.namazvakti,
+  kalıcı release imzalı, 81 il / 973 resmi ilçe ve düzeltilmiş Kıble pusulası
+  dahil) yeniden paketlenerek GitHub Releases ve web sitesinde yayınlandı.
 
 
 --------------------------------------------------------------------------------
