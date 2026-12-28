@@ -4,12 +4,30 @@ NAMAZ VAKTİ UYGULAMASI - SÜRÜM GEÇMİŞİ VE DEĞİŞİKLİK GÜNLÜĞÜ (VE
 Proje      : Namaz Vakti (Android - Flutter / Dart + Native Kotlin)
 Paket Adı  : com.senayazilim.namazvakti
 Mimari     : %100 Çevrimdışı (Sıfır İnternet İzni) • Diyanet Usulü & Hassas Mod
-Son Sürüm  : v1.1.16 (Build 16) - 27.12.2026
+Son Sürüm  : v1.1.18 (Build 18) - 28.12.2026
 APK Çıktısı: build/app/outputs/flutter-apk/NamazVaktiApp.apk
 Web Sitesi : https://senayazilim.com/products/NamazVaktiApp/
 GitHub     : https://github.com/senayazilim/NamazVaktiApp/releases
 Geliştirici: Sena Yazılım - info@senayazilim.com
 ================================================================================
+
+
+--------------------------------------------------------------------------------
+v1.1.18 (Build 18) - 28.12.2026
+--------------------------------------------------------------------------------
+[Yeni Özellikler]
+- Türkiye'nin 81 ilindeki tüm 973 resmi ilçe (Konya/Selçuklu, Meram, Karatay;
+  Kayseri/Melikgazi, Kocasinan, Talas; İstanbul'un 39 ilçesi, Ankara'nın 25
+  ilçesi vb. eksiksiz tamamı) gerçek WGS84 koordinatlarıyla %100 çevrimdışı
+  konum kataloğuna eklendi (toplam 1.003 kayıt).
+- Konum aramasına çoklu kelime desteği eklendi (ör. "konya selçuklu",
+  "kayseri centrum").
+
+[Dil Düzeltmeleri]
+- İngilizce (EN) modunda özel il/ilçe adları korunurken "Merkez" kelimesi
+  uygulamanın tüm ekranlarında, konum seçicide, bildirim şeridinde ve
+  widget'ta "Centrum" olarak gösterilecek şekilde güncellendi (ör.
+  "Kayseri / Centrum (GPS)").
 
 
 --------------------------------------------------------------------------------
