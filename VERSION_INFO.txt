@@ -4,12 +4,27 @@ NAMAZ VAKTİ UYGULAMASI - SÜRÜM GEÇMİŞİ VE DEĞİŞİKLİK GÜNLÜĞÜ (VE
 Proje      : Namaz Vakti (Android - Flutter / Dart + Native Kotlin)
 Paket Adı  : com.senayazilim.namazvakti
 Mimari     : %100 Çevrimdışı (Sıfır İnternet İzni) • Diyanet Usulü & Hassas Mod
-Son Sürüm  : v1.1.21 (Build 21) - 30.12.2026
+Son Sürüm  : v1.1.22 (Build 22) - 30.12.2026
 APK Çıktısı: build/app/outputs/flutter-apk/NamazVaktiApp.apk
 Web Sitesi : https://senayazilim.com/products/NamazVaktiApp/
 GitHub     : https://github.com/senayazilim/NamazVaktiApp/releases
 Geliştirici: Sena Yazılım - info@senayazilim.com
 ================================================================================
+
+
+--------------------------------------------------------------------------------
+v1.1.22 (Build 22) - 30.12.2026
+--------------------------------------------------------------------------------
+[Hata Düzeltmeleri]
+- Xiaomi HyperOS / MIUI ve tüm Android cihazlarda üst durum çubuğu (status bar)
+  hilal + dakika simgesinin güvenilir biçimde görünmesi için 61 adet bildirim
+  ikonu (ic_stat_min_01..60 ve ic_stat_crescent) VectorDrawable XML yerine
+  tüm ekran yoğunluklarına (mdpi 24px, hdpi 36px, xhdpi 48px, xxhdpi 72px,
+  xxxhdpi 96px — toplam 305 dosya) özel 4x süper-örneklemeli saf beyaz +
+  şeffaf alfa monokrom PNG olarak üretildi.
+- Ön plan bildirim servisine FOREGROUND_SERVICE_IMMEDIATE ve marka vurgu rengi
+  (setColor) eklenerek Android 12–16 / HyperOS durum çubuğu gecikme/gizleme
+  sorunları giderildi.
 
 
 --------------------------------------------------------------------------------
