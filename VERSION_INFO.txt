@@ -4,12 +4,30 @@ NAMAZ VAKTİ UYGULAMASI - SÜRÜM GEÇMİŞİ VE DEĞİŞİKLİK GÜNLÜĞÜ (VE
 Proje      : Namaz Vakti (Android - Flutter / Dart + Native Kotlin)
 Paket Adı  : com.senayazilim.namazvakti
 Mimari     : %100 Çevrimdışı (Sıfır İnternet İzni) • Diyanet Usulü & Hassas Mod
-Son Sürüm  : v1.1.22 (Build 22) - 30.12.2026
+Son Sürüm  : v1.1.23 (Build 23) - 30.12.2026
 APK Çıktısı: build/app/outputs/flutter-apk/NamazVaktiApp.apk
 Web Sitesi : https://senayazilim.com/products/NamazVaktiApp/
 GitHub     : https://github.com/senayazilim/NamazVaktiApp/releases
 Geliştirici: Sena Yazılım - info@senayazilim.com
 ================================================================================
+
+
+--------------------------------------------------------------------------------
+v1.1.23 (Build 23) - 30.12.2026
+--------------------------------------------------------------------------------
+[Yeni Özellikler]
+- Üst sistem durum çubuğu (status bar) ikonu Hicri ay evreleri desteğiyle
+  zenginleştirildi:
+  * Sıradaki namaz vaktine 60 dakikadan fazla süre varken, o günün Hicri ay
+    gününe (1–30) karşılık gelen gerçek ay evresi (yeni ay, hilal, ilk dördün,
+    şişkin ay, dolunay, son dördün, eski ay) özel olarak dilimlenip 5 ekran
+    yoğunluğunda (mdpi–xxxhdpi, toplam 150 monokrom PNG) üretilen yüksek
+    çözünürlüklü ikonlarla durum çubuğunda gösterilir.
+  * Ay evresi ikonu her gün tam Akşam ezanı (Maghrib) vaktiyle birlikte
+    otomatik olarak bir sonraki Hicri günün ay evresine geçer (29 ve 30
+    günlük Hicri ay sonları ile Hicri gün düzeltme ayarı birebir korunur).
+  * Sıradaki namaz vaktine 60 dakika ve daha az süre kaldığında mevcut
+    hilal + dakika geri sayım ikonları (1–60) gösterilmeye devam eder.
 
 
 --------------------------------------------------------------------------------
