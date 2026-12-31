@@ -4,12 +4,35 @@ NAMAZ VAKTİ UYGULAMASI - SÜRÜM GEÇMİŞİ VE DEĞİŞİKLİK GÜNLÜĞÜ (VE
 Proje      : Namaz Vakti (Android - Flutter / Dart + Native Kotlin)
 Paket Adı  : com.senayazilim.namazvakti
 Mimari     : %100 Çevrimdışı (Sıfır İnternet İzni) • Diyanet Usulü & Hassas Mod
-Son Sürüm  : v1.1.23 (Build 23) - 30.12.2026
+Son Sürüm  : v1.1.24 (Build 24) - 31.12.2026
 APK Çıktısı: build/app/outputs/flutter-apk/NamazVaktiApp.apk
 Web Sitesi : https://senayazilim.com/products/NamazVaktiApp/
 GitHub     : https://github.com/senayazilim/NamazVaktiApp/releases
 Geliştirici: Sena Yazılım - info@senayazilim.com
 ================================================================================
+
+
+--------------------------------------------------------------------------------
+v1.1.24 (Build 24) - 31.12.2026
+--------------------------------------------------------------------------------
+[Yeni Özellikler]
+- Ayarlar ekranına üst sistem çubuğu (status bar) ikonu için 3 ayrı kontrol
+  anahtarı eklendi (TR ve EN tam dil desteğiyle):
+  1) "Üst sistem çubuğunda hilâl göster": Son 60 dakika haricinde sabit hilâl
+     simgesi gösterir.
+  2) "Hilâl yerine ayın evrelerini göster": 1. seçenekle karşılıklı dışlamalı
+     çalışır (biri açıldığında diğeri otomatik kapanır); her ikisi de kapalıysa
+     son 60 dakika dışında durum çubuğu boş bırakılır.
+  3) "Sıradaki vakte son 60 dk kaldığında kalan dakikayı hilâl içinde göster":
+     Üstteki iki seçenekten tamamen bağımsız olarak çalışır; açıksa son 60 dk
+     içinde kalan dakikayı (60..1) hilâl içinde gösterir, vakit girdikten sonra
+     üstteki tercihe (hilâl / ayın evresi / boş) geri döner.
+- Ayın evreleri hesaplaması takvim günü yerine gerçek kavuşum ayı döngüsüne
+  (29 gün 12 saat 44 dakika — Jean Meeus gerçek yeni ay zamanları) bağlandı;
+  30 evre bu astronomik döngü boyunca kesintisiz ilerler.
+- Hakkında ekranına Ay'ın tam döngüsünün gerçekte 29 gün 12 saat 44 dakika
+  sürdüğünü (bazı Hicri ayların 29, bazılarının 30 gün olmasının sebebini)
+  açıklayan kısa teknik bilgi eklendi.
 
 
 --------------------------------------------------------------------------------
