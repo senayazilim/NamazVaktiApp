@@ -4,12 +4,30 @@ NAMAZ VAKTİ UYGULAMASI - SÜRÜM GEÇMİŞİ VE DEĞİŞİKLİK GÜNLÜĞÜ (VE
 Proje      : Namaz Vakti (Android - Flutter / Dart + Native Kotlin)
 Paket Adı  : com.senayazilim.namazvakti
 Mimari     : %100 Çevrimdışı (Sıfır İnternet İzni) • Diyanet Usulü & Hassas Mod
-Son Sürüm  : v1.1.24 (Build 24) - 31.12.2026
+Son Sürüm  : v1.1.25 (Build 25) - 31.12.2026
 APK Çıktısı: build/app/outputs/flutter-apk/NamazVaktiApp.apk
+AAB Çıktısı: build/app/outputs/bundle/release/NamazVaktiApp.aab
 Web Sitesi : https://senayazilim.com/products/NamazVaktiApp/
 GitHub     : https://github.com/senayazilim/NamazVaktiApp/releases
 Geliştirici: Sena Yazılım - info@senayazilim.com
 ================================================================================
+
+
+--------------------------------------------------------------------------------
+v1.1.25 (Build 25) - 31.12.2026
+--------------------------------------------------------------------------------
+[Google Play Yayın Paketi (AAB) ve Politika Uyumluluğu]
+- Google Play Store'a doğrudan yüklenebilir imzalı Android App Bundle paketi
+  (NamazVaktiApp.aab) hazırlandı (targetSdk 36 / Android 16, 16 KB bellek sayfa
+  hizalaması, 64-bit arm64-v8a + armeabi-v7a + x86_64 desteği).
+- Google Play "Kesin Alarm İzni" politikasına tam uyum için yalnızca çalar saat
+  ve takvim uygulamalarına izin verilen USE_EXACT_ALARM izni manifestten
+  kaldırıldı; uygulama SCHEDULE_EXACT_ALARM + güvenli geri dönüş (fallback)
+  mekanizmasıyla sorunsuz çalışmaya devam eder.
+- Google Play Console çökme analizleri için R8 mapping dosyasına ek olarak
+  native debug sembolleri (SYMBOL_TABLE) AAB paketine otomatik dahil edildi.
+- Özel amaçlı ön plan hizmeti (FOREGROUND_SERVICE_SPECIAL_USE) alt tür
+  açıklaması Google Play inceleme yönergelerine uygun hale getirildi.
 
 
 --------------------------------------------------------------------------------
