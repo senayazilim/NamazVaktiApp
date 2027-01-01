@@ -4,13 +4,32 @@ NAMAZ VAKTİ UYGULAMASI - SÜRÜM GEÇMİŞİ VE DEĞİŞİKLİK GÜNLÜĞÜ (VE
 Proje      : Namaz Vakti (Android - Flutter / Dart + Native Kotlin)
 Paket Adı  : com.senayazilim.namazvakti
 Mimari     : %100 Çevrimdışı (Sıfır İnternet İzni) • Diyanet Usulü & Hassas Mod
-Son Sürüm  : v1.1.31 (Build 31) - 01.01.2027
+Son Sürüm  : v1.1.32 (Build 32) - 01.01.2027
 APK Çıktısı: build/app/outputs/flutter-apk/NamazVaktiApp.apk
 AAB Çıktısı: build/app/outputs/bundle/release/NamazVaktiApp.aab
 Web Sitesi : https://senayazilim.com/products/NamazVaktiApp/
 GitHub     : https://github.com/senayazilim/NamazVaktiApp/releases
 Geliştirici: Sena Yazılım - info@senayazilim.com
 ================================================================================
+
+
+--------------------------------------------------------------------------------
+v1.1.32 (Build 32) - 01.01.2027
+--------------------------------------------------------------------------------
+[6 Tema Rengi (Açık/Koyu), Varsayılan 2 Satır Tema ve Bildirim Çubuğu Sabah/Kıble Seçimi]
+- Bildirim çubuğu seçenekleri sadeleştirildi ve aynı büyük ayar grubu içine
+  alındı:
+  • "Bildirim çubuğunda Sabah veya Kıble vakti görünsün" seçeneği kaldırıldı.
+  • Yerine birbirini otomatik kapatan ve varsayılan olarak kapalı gelen iki ayrı
+    anahtar eklendi: "Bildirim çubuğunda Sabah vakti görünsün" ve "Bildirim
+    çubuğunda Kıble vakti görünsün". İkisi de kapalıyken yalnızca 6 ana vakit
+    geniş ve rahat okunur biçimde gösterilir.
+- Tema Ayarları ayrı bir çerçeve (kart) olarak düzenlendi:
+  • "Ana Ekran Teması" bölümü ayrı bir alt çerçeve içine alındı ve varsayılan
+    tema en sağdaki "2 Satır" (3×2 kaydırmasız) düzeni olarak ayarlandı.
+  • Tema Ayarları çerçevesinin alt kısmına her biri hem Açık hem Koyu moda
+    uyumlu 6 farklı tema rengi eklendi: Zümrüt, Safir, Kehribar, Turkuaz, Bordo
+    ve Mürdüm (TR/EN tam dil desteğiyle).
 
 
 --------------------------------------------------------------------------------
