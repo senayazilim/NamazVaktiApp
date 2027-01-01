@@ -4,13 +4,44 @@ NAMAZ VAKTİ UYGULAMASI - SÜRÜM GEÇMİŞİ VE DEĞİŞİKLİK GÜNLÜĞÜ (VE
 Proje      : Namaz Vakti (Android - Flutter / Dart + Native Kotlin)
 Paket Adı  : com.senayazilim.namazvakti
 Mimari     : %100 Çevrimdışı (Sıfır İnternet İzni) • Diyanet Usulü & Hassas Mod
-Son Sürüm  : v1.1.27 (Build 27) - 01.01.2027
+Son Sürüm  : v1.1.28 (Build 28) - 01.01.2027
 APK Çıktısı: build/app/outputs/flutter-apk/NamazVaktiApp.apk
 AAB Çıktısı: build/app/outputs/bundle/release/NamazVaktiApp.aab
 Web Sitesi : https://senayazilim.com/products/NamazVaktiApp/
 GitHub     : https://github.com/senayazilim/NamazVaktiApp/releases
 Geliştirici: Sena Yazılım - info@senayazilim.com
 ================================================================================
+
+
+--------------------------------------------------------------------------------
+v1.1.28 (Build 28) - 01.01.2027
+--------------------------------------------------------------------------------
+[Yeni Özellikler ve Arayüz İyileştirmeleri - 2 Kademeli Konum ve Kompakt Bildirimler]
+- İki kademeli İl -> İlçe konum seçimi eklendi:
+  • İlk adımda 81 il Türkçe alfabetik sırada (enlem, boylam, rakım ve ilçe
+    sayısı özetiyle) listelenir; arama kutusundan il veya ilçe doğrudan
+    aranabilir.
+  • Bir ile dokunulduğunda "<İl> — İlçe seç" ekranı açılır; üstte yıldızlı
+    "İl merkezi (<İl>)" sabitlenir ve altında ilçe arama kutusuyla o ilin
+    tüm resmi ilçeleri konum ve rakım bilgileriyle listelenir.
+- Ayarlar ekranındaki bildirim bölümü çok daha az yer kaplayan kompakt ızgara
+  tablolarıyla yenilendi:
+  • Vakitlerden Önce Uyarılar: Tek satırda [Onay Kutusu] + Vakit + [-] [dk] [+]
+    + [Ses...] kompakt tablo tasarımı.
+  • Vakit Zamanında Uyarılar: Üstte Pt Sa Ça Pe Cu Ct Pz başlıkları, satırlarda
+    vakit adı + 7 gün onay kutusu + [Ses...] butonuyla kompakt ızgara tablosu.
+  • Bayram Namazı Uyarıları: Ramazan ve Kurban Bayramı için "Vaktinde" onay
+    kutusu ve "Vaktinden Önce" (dakika adımlayıcı + ses seçimi) tablosu eklendi
+    (Diyanet standardına göre Güneş + 45 dk Bayram namazı vaktiyle otomatik
+    planlanır).
+- Yeni bildirim ve sessize alma seçenekleri eklendi (TR ve EN tam dil desteğiyle):
+  • Vakit çıkıyor uyarısı (dakika adımlayıcısıyla),
+  • Haftalık kaza hatırlatması (Cuma günleri),
+  • Kerahat vakti bildirimi (3 kerahat başlangıcında),
+  • Duha (Kuşluk) vakti bildirimi (günün Duha saati göstergesiyle),
+  • İmsakiye bildirimi (Sahur / İmsak ve İftar / Akşam),
+  • Namaz vaktinde telefonu sessize al (süre dolunca telefon eski ses ayarına
+    otomatik döner).
 
 
 --------------------------------------------------------------------------------
