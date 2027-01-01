@@ -4,13 +4,34 @@ NAMAZ VAKTİ UYGULAMASI - SÜRÜM GEÇMİŞİ VE DEĞİŞİKLİK GÜNLÜĞÜ (VE
 Proje      : Namaz Vakti (Android - Flutter / Dart + Native Kotlin)
 Paket Adı  : com.senayazilim.namazvakti
 Mimari     : %100 Çevrimdışı (Sıfır İnternet İzni) • Diyanet Usulü & Hassas Mod
-Son Sürüm  : v1.1.25 (Build 25) - 31.12.2026
+Son Sürüm  : v1.1.26 (Build 26) - 01.01.2027
 APK Çıktısı: build/app/outputs/flutter-apk/NamazVaktiApp.apk
 AAB Çıktısı: build/app/outputs/bundle/release/NamazVaktiApp.aab
 Web Sitesi : https://senayazilim.com/products/NamazVaktiApp/
 GitHub     : https://github.com/senayazilim/NamazVaktiApp/releases
 Geliştirici: Sena Yazılım - info@senayazilim.com
 ================================================================================
+
+
+--------------------------------------------------------------------------------
+v1.1.26 (Build 26) - 01.01.2027
+--------------------------------------------------------------------------------
+[Yeni Özellikler - Tema Seçimi (Açık / Koyu + 3 Ana Ekran Düzeni)]
+- Ayarlar ekranına kapsamlı "Tema Seçimi" bölümü eklendi:
+  1) Üst Renk Modu ayarı ("Sistem", "Açık", "Koyu"): Seçilen renk modu altta
+     tercih edilen tüm ana ekran temalarına otomatik olarak uygulanır.
+  2) Canlı görsel önizleme kartlarıyla 3 farklı ana ekran teması (her biri hem
+     Açık hem Koyu görünüme özel renk paletleriyle):
+     • Klasik: Alışılmış zümrüt-altın dikey vakit listesi görünümü.
+     • 2 Sütun (Kaydırmasız): Uygulama açılır açılmaz tek ekranda kaydırmaya
+       gerek kalmadan atmosferik cami silüetli geri sayım kartı altında tüm
+       6 vakti 2 sütun × 3 satır kart düzeninde gösterir.
+     • 2 Satır (Kaydırmasız): Tüm 6 vakti tek bakışta yatay 2 satır × 3 sütun
+       kompakt kartlar halinde sunar; sıradaki vakit ve mevcut vakit ("şu an")
+       vurgulanır.
+- Yeni temalarda Diyanet / Hassas (saniyeli) mod geçişi, Kerahat uyarısı,
+  Eyyâm-ı biyd, kandil/bayram bilgisi, sesli okuma (TTS) butonu, tablet/katlanabilir
+  ekran uyumu, %160 yazı büyütme ve TR/EN dil desteği eksiksiz korundu.
 
 
 --------------------------------------------------------------------------------
