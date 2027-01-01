@@ -4,13 +4,30 @@ NAMAZ VAKTİ UYGULAMASI - SÜRÜM GEÇMİŞİ VE DEĞİŞİKLİK GÜNLÜĞÜ (VE
 Proje      : Namaz Vakti (Android - Flutter / Dart + Native Kotlin)
 Paket Adı  : com.senayazilim.namazvakti
 Mimari     : %100 Çevrimdışı (Sıfır İnternet İzni) • Diyanet Usulü & Hassas Mod
-Son Sürüm  : v1.1.30 (Build 30) - 01.01.2027
+Son Sürüm  : v1.1.31 (Build 31) - 01.01.2027
 APK Çıktısı: build/app/outputs/flutter-apk/NamazVaktiApp.apk
 AAB Çıktısı: build/app/outputs/bundle/release/NamazVaktiApp.aab
 Web Sitesi : https://senayazilim.com/products/NamazVaktiApp/
 GitHub     : https://github.com/senayazilim/NamazVaktiApp/releases
 Geliştirici: Sena Yazılım - info@senayazilim.com
 ================================================================================
+
+
+--------------------------------------------------------------------------------
+v1.1.31 (Build 31) - 01.01.2027
+--------------------------------------------------------------------------------
+[Hata Düzeltmesi - Kilit Ekranı ve Bildirim Çubuğu Kesilme / Genişletme Düzeltmesi]
+- Android 12–16 / Xiaomi HyperOS kilit ekranı ve bildirim çubuğunda alt vakit
+  satırının dikeyde yarım kesilmesi ve saatlerin birbirine değmesi sorunu
+  giderildi:
+  • Hem 6 sütunlu hem 7 sütunlu bildirim şeritleri (prayer_strip_compact_6.xml
+    ve prayer_strip_compact.xml) Android'in 48dp daraltılmış bildirim yüksekliği
+    sınırının içine tam sığacak (~39–42dp) ve sistem yazı boyutu ölçeğinden
+    etkilenmeyecek şekilde sans-serif-condensed + sabit dp ölçüleriyle yeniden
+    kalibre edildi.
+  • Sağdaki genişletme okuna basmaya gerek kalmadan tüm vakitler ve saatler tek
+    bakışta tam okunur; ok işaretine basılsa dahi düz metin görünümüne düşmez
+    (customBigContentView aynı şeritle eşleştirildi).
 
 
 --------------------------------------------------------------------------------
