@@ -4,13 +4,41 @@ NAMAZ VAKTİ UYGULAMASI - SÜRÜM GEÇMİŞİ VE DEĞİŞİKLİK GÜNLÜĞÜ (VE
 Proje      : Namaz Vakti (Android - Flutter / Dart + Native Kotlin)
 Paket Adı  : com.senayazilim.namazvakti
 Mimari     : %100 Çevrimdışı (Sıfır İnternet İzni) • Diyanet Usulü & Hassas Mod
-Son Sürüm  : v1.1.26 (Build 26) - 01.01.2027
+Son Sürüm  : v1.1.27 (Build 27) - 01.01.2027
 APK Çıktısı: build/app/outputs/flutter-apk/NamazVaktiApp.apk
 AAB Çıktısı: build/app/outputs/bundle/release/NamazVaktiApp.aab
 Web Sitesi : https://senayazilim.com/products/NamazVaktiApp/
 GitHub     : https://github.com/senayazilim/NamazVaktiApp/releases
 Geliştirici: Sena Yazılım - info@senayazilim.com
 ================================================================================
+
+
+--------------------------------------------------------------------------------
+v1.1.27 (Build 27) - 01.01.2027
+--------------------------------------------------------------------------------
+[Hata Düzeltmesi ve Güçlendirme - Kesin Sesli Vakit Alarmları]
+- Vakit alarmlarının Android Doze modu, üretici pil yöneticileri (Xiaomi
+  HyperOS, Honor MagicOS, Samsung OneUI), sessiz/titreşim modu veya özel ses
+  dosyası (SAF content:// URI) kısıtlamaları sebebiyle ses vermemesi sorunu
+  köklü olarak çözüldü:
+  • Yerel Kotlin alarm motoru (PrayerAlarmManager + PrayerAlarmReceiver)
+    eklendi; vakit alarmları artık AlarmManager.setAlarmClock + kısa WakeLock
+    ile tam vaktinde uyandırılır.
+  • Seçilen bildirim/ezan sesi doğrudan uygulama içinden Android'in Alarm ses
+    kanalı (AudioAttributes.USAGE_ALARM) üzerinden oynatılır; 4 kademeli
+    güvenli ses yedeği (MediaPlayer -> Ringtone -> Sistem Varsayılanı ->
+    ToneGenerator) ve kapalı Alarm sesi için geçici ses tabanı + otomatik
+    geri yükleme mekanizması eklendi.
+  • Bildirim üzerinde tek dokunuşla "Durdur" (Stop) düğmesi yer alır; ses
+    tamamlandığında veya en fazla 20 saniye içinde otomatik durur.
+- Ayarlar > Namaz Vakti Bildirimleri bölümüne eklendi:
+  • "Sessiz / titreşim modunda da alarmı çal (Zorla)" anahtarı (varsayılan açık),
+  • "Test Alarmı Çal (3 sn)" butonu (gerçek alarm akışını anında test etme),
+  • Android 14+ Kesin Alarm (SCHEDULE_EXACT_ALARM) veya pil kısıtlaması tespit
+    edildiğinde tek dokunuşla ilgili sistem ayarını açan uyarı kartı.
+- Uygulama açılışında, ön plana dönüşte, gün dönümünde, cihaz yeniden
+  başlatıldığında ve kesin alarm izni verildiğinde 7 günlük vakit alarmları
+  otomatik olarak yeniden planlanır.
 
 
 --------------------------------------------------------------------------------
