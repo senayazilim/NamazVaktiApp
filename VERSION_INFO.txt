@@ -4,13 +4,44 @@ NAMAZ VAKTİ UYGULAMASI - SÜRÜM GEÇMİŞİ VE DEĞİŞİKLİK GÜNLÜĞÜ (VE
 Proje      : Namaz Vakti (Android - Flutter / Dart + Native Kotlin)
 Paket Adı  : com.senayazilim.namazvakti
 Mimari     : %100 Çevrimdışı (Sıfır İnternet İzni) • Diyanet Usulü & Hassas Mod
-Son Sürüm  : v1.1.28 (Build 28) - 01.01.2027
+Son Sürüm  : v1.1.29 (Build 29) - 01.01.2027
 APK Çıktısı: build/app/outputs/flutter-apk/NamazVaktiApp.apk
 AAB Çıktısı: build/app/outputs/bundle/release/NamazVaktiApp.aab
 Web Sitesi : https://senayazilim.com/products/NamazVaktiApp/
 GitHub     : https://github.com/senayazilim/NamazVaktiApp/releases
 Geliştirici: Sena Yazılım - info@senayazilim.com
 ================================================================================
+
+
+--------------------------------------------------------------------------------
+v1.1.29 (Build 29) - 01.01.2027
+--------------------------------------------------------------------------------
+[Ayarlar Arayüzü Sadeleştirme, Bayram/Ses Tablosu İyileştirmesi ve Sessiz Mod İzni Düzeltmesi]
+- "Vakit çıkıyor uyarısı" ve "Haftalık kaza hatırlatması" seçenekleri ayarlardan
+  ve alarm planlayıcıdan kaldırılarak bildirim menüsü sadeleştirildi.
+- "Sessiz Mod İznini Ver" (Namaz vaktinde telefonu sessize al) özelliği düzeltildi:
+  • AndroidManifest.xml içine eksik olan ACCESS_NOTIFICATION_POLICY izni eklendi;
+    artık "Namaz Vakti" uygulaması Android Rahatsız Etmeyin / Modlar'a erişim
+    listesinde görünür ve izin verilebilir.
+  • Android 11+ cihazlarda doğrudan uygulamanın kendi izin ekranını açma
+    (NOTIFICATION_POLICY_ACCESS_DETAIL_SETTINGS) ve kullanıcıya net yol gösteren
+    açıklama penceresi + izin onay durumu göstergesi eklendi.
+- "Bayram Namazı Uyarıları" tablosu yeniden hizalandı ve büyütüldü:
+  • "Vaktinde" başlığı ve onay kutuları sola hizalanıp Ramazan/Kurban
+    etiketlerine yaklaştırıldı; "Vaktinden Önce" başlığı kendi onay kutusuyla
+    sola hizalandı ve açılan alanda butonlar/yazılar büyütüldü.
+  • Bölüm altına "Bayram namazları kuşluk vaktinde kılınır. (Güneş+Kerahat)"
+    bilgi notu eklendi ve Bayram namazı vakti Güneş + Sabah Kerahati olarak
+    birebir uyumlu hale getirildi.
+- "Duha (Kuşluk) vakti bildirimi" açıklamasına "(Güneş+Kerahat)" bilgisi
+  eklendi (Güneş + Sabah Kerahati süresiyle canlı hesaplanır).
+- "Vakit Zamanında Uyarılar" ve "Vakitlerden Önce Uyarılar" tablolarındaki ses
+  butonları hoparlör simgesi + "Ses" biçimine güncellendi; İngilizce dilde veya
+  ekranın daraldığı/yazı boyutunun büyüdüğü durumlarda otomatik olarak yalnızca
+  hoparlör simgesi gösterilir.
+- Kerahat Vakti Süreleri, Hicri Gün Düzeltme, Bayan Özel ve Sessizde Kalma
+  Süresi dahil tüm +/- sayısal ayarlar kutulu [-][değer dk/gün][+] adımlayıcı
+  tasarımıyla tek standarda kavuşturuldu.
 
 
 --------------------------------------------------------------------------------
