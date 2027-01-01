@@ -4,13 +4,37 @@ NAMAZ VAKTİ UYGULAMASI - SÜRÜM GEÇMİŞİ VE DEĞİŞİKLİK GÜNLÜĞÜ (VE
 Proje      : Namaz Vakti (Android - Flutter / Dart + Native Kotlin)
 Paket Adı  : com.senayazilim.namazvakti
 Mimari     : %100 Çevrimdışı (Sıfır İnternet İzni) • Diyanet Usulü & Hassas Mod
-Son Sürüm  : v1.1.29 (Build 29) - 01.01.2027
+Son Sürüm  : v1.1.30 (Build 30) - 01.01.2027
 APK Çıktısı: build/app/outputs/flutter-apk/NamazVaktiApp.apk
 AAB Çıktısı: build/app/outputs/bundle/release/NamazVaktiApp.aab
 Web Sitesi : https://senayazilim.com/products/NamazVaktiApp/
 GitHub     : https://github.com/senayazilim/NamazVaktiApp/releases
 Geliştirici: Sena Yazılım - info@senayazilim.com
 ================================================================================
+
+
+--------------------------------------------------------------------------------
+v1.1.30 (Build 30) - 01.01.2027
+--------------------------------------------------------------------------------
+[İlk Açılış Konum İkazı, Büyük Puntolu 6 Sütunlu Bildirim Çubuğu ve Hakkında Web Linki]
+- İlk kurulumda kullanıcı henüz il/ilçe veya GPS konumu seçmediyse:
+  • Uygulama içindeki konum alanları varsayılan olarak dikkat çekici biçimde
+    "Konum seçiniz..." (EN: "Select location...") olarak gösterilir.
+  • Kullanıcı bir konum seçene kadar program her açılışta "Konum Seçimi Gerekli"
+    uyarı penceresiyle ("Konum Seç", "GPS ile Bul", "Daha Sonra") nazikçe ikaz
+    edilir; böylece varsayılan şehirle yanlış vakit görülmesi engellenir.
+- Bildirim çubuğu ayarlarına "Bildirim çubuğunda Sabah veya Kıble vakti görünsün"
+  seçeneği eklendi ("Kıble vakti yerine Sabah vakti görünsün" anahtarının üstüne):
+  • Açıkken alttaki anahtarın durumuna göre 7 sütunlu şeritte Kıble veya Sabah
+    vakti gösterilir.
+  • İkisi de kapalıyken orta sütun tamamen kaldırılır ve kalan 6 ana namaz vakti
+    Android'in daraltılmış bildirim yüksekliği sınırına kadar büyütülmüş çok daha
+    okunaklı puntoyla tek bakışta (genişletme oku çıkmadan) gösterilir.
+- Bildirim çubuğunda Android'in dikey genişletme okunu (⌄) tetikleyen
+  customBigContentView kaldırılarak tüm vakitlerin tek bakışta okunması
+  garantilendi.
+- Hakkında ekranının en altına tıklanabilir resmi ürün sayfası bağlantısı eklendi:
+  https://senayazilim.com/products/NamazVaktiApp/
 
 
 --------------------------------------------------------------------------------
